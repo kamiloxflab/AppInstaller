@@ -1357,6 +1357,26 @@
    ]
   },
   {
+   "id": "klakk",
+   "name": "Klakk",
+   "category": "utilities",
+   "icons": [
+    "@tryklakk.com"
+   ],
+   "desc": {
+    "pl": "Dźwięki klawiatury mechanicznej podczas pisania. 3 dni na próbę od pierwszego uruchomienia, potem 6,99 USD + podatek. Instalator bez podpisu cyfrowego.",
+    "en": "Mechanical keyboard sounds as you type. Three-day trial from first launch, then US$6.99 plus applicable tax. Unsigned installer."
+   },
+   "detect": "^Klakk(?: |$)",
+   "sources": [
+    {
+     "type": "winget",
+     "id": "Klakk.Klakk",
+     "asUser": true
+    }
+   ]
+  },
+  {
    "id": "winrar",
    "name": "WinRAR",
    "category": "utilities",
